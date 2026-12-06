@@ -37,8 +37,15 @@ export const Profile = () => {
                     </div>
                 </div>
                 <div className="about-box summary-box">
-                    <p>I’m a 3rd-year Computer Science student at BINUS University with leadership experience in student organizations and hands-on practice as a part-time Sales Manager. <span style={{ fontWeight: '700', color: 'var(--accent-color)' }}>Skilled in AI and Data Analytics</span>, I’ve delivered personal projects and coordinated internal fundraising initiatives. Proactive, detail-oriented, and team-focused, I’m eager to apply my skills to real-world projects and collaborative challenges.</p>
-                    <motion.a href="https://drive.google.com/file/d/1czGVHIKYc59m_BAlE39uGWeSe9Y7xGqi/view?usp=sharing" target="_blank" className="cv-button" whileHover={{scale:1.05}} whileTap={{scale:0.95}}>Download CV</motion.a>
+                    <p>
+                        Final-year Computer Science student at BINUS University, with a focus on Intelligence Systems.
+                        Data Engineer Intern at PT Bank Central Asia, gaining hands-on experience in building data pipelines
+                        and internal web platforms for AI solutions. 
+                        <span style={{ fontWeight: '700', color: 'var(--accent-color)' }}>Proficient in Python, Docker, and Exploratory Data Analysis</span>. 
+                        Proactive and driven to turn data into reliable, usable insights, with a record of 
+                        <span style={{ fontWeight: '700', color: 'var(--accent-color)' }}>leading teams</span> and <span style={{ fontWeight: '700', color: 'var(--accent-color)' }}>coordinating projects</span> in student organizations.
+                    </p>
+                    <motion.a href="https://drive.google.com/file/d/1bATWsKp1MjRBxA6OhrBTZowWAyz6owhu/view?usp=drive_link" target="_blank" className="cv-button" whileHover={{scale:1.05}} whileTap={{scale:0.95}}>Download CV</motion.a>
                 </div>
             </motion.div>
 
@@ -107,6 +114,29 @@ export const Profile = () => {
             <motion.h2 className="section-title" variants={FadeInUp} initial="initial" whileInView="animate" viewport={{once: true}}>
                 My Experiences
             </motion.h2>
+            
+            <motion.div className="experience-container">
+                <motion.div className="exp">
+                    <motion.div className="exp-header">
+                        <div className="header-wrapper">
+                            <h3>Data Engineer Intern</h3>
+                            <div className="date">
+                                <span>Feb 2026 - Expected Feb 2027</span>
+                            </div>
+                        </div>
+                        <h5>PT Bank Central Asia Tbk (BCA)</h5>
+                    </motion.div>
+
+                    <motion.div className="exp-content">
+                        <ul className="exp-list">
+                            <li>Built 5 end-to-end ETL pipelines for AI solutions, with integrated logging for monitoring, while refactoring code and project structure for maintainability.</li>
+                            <li>Developed a pip-installable LLM batching library that processes 50-80k records daily.</li>
+                            <li>Designed, built, and maintained 3 separate internal applications, including a Back Office system for dynamic database management and a Sandbox Platform that serves as a central hub for managing 10+ internal tools.</li>
+                            <li>Initiated the migration from Svelte 4 to Svelte 5 to modernize future web development.</li>
+                        </ul>
+                    </motion.div>
+                </motion.div>
+            </motion.div>
 
             <motion.div className="experience-container">
                 <motion.div className="exp">
@@ -114,10 +144,10 @@ export const Profile = () => {
                         <div className="header-wrapper">
                             <h3>Sales Manager</h3>
                             <div className="date">
-                                <span>Mar 2025 - Present</span>
+                                <span>Mar 2025 - Dec 2025</span>
                             </div>
                         </div>
-                        <h5>Mulai</h5>
+                        <h5>Mulai.com</h5>
                     </motion.div>
 
                     <motion.div className="exp-content">

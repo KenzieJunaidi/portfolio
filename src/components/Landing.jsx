@@ -37,7 +37,7 @@ export const Landing = () => {
                     </motion.p>
 
                     <motion.div className="my-buttons" variants={staggerContainer}>
-                        <motion.a href="https://drive.google.com/file/d/1SjAYGxwArl91f9Fa5MR3Hzr976uY7cpN/view?usp=sharing" target="_blank" className="primary-button" whileHover={{scale:1.05}} whileTap={{scale:0.95}}>Download CV</motion.a>
+                        <motion.a href="https://drive.google.com/file/d/1bATWsKp1MjRBxA6OhrBTZowWAyz6owhu/view?usp=sharing" target="_blank" className="primary-button" whileHover={{scale:1.05}} whileTap={{scale:0.95}}>Download CV</motion.a>
                         <motion.a href="#contact" className="secondary-button" whileHover={{scale:1.05}} whileTap={{scale:0.95}}>Contact Me</motion.a>
                     </motion.div>
 
