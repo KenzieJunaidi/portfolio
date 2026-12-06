@@ -40,10 +40,8 @@ export const Profile = () => {
                     <p>
                         Final-year Computer Science student at BINUS University, with a focus on Intelligence Systems.
                         Data Engineer Intern at PT Bank Central Asia, gaining hands-on experience in building data pipelines
-                        and internal web platforms for AI solutions. 
-                        <span style={{ fontWeight: '700', color: 'var(--accent-color)' }}>Proficient in Python, Docker, and Exploratory Data Analysis</span>. 
-                        Proactive and driven to turn data into reliable, usable insights, with a record of 
-                        <span style={{ fontWeight: '700', color: 'var(--accent-color)' }}>leading teams</span> and <span style={{ fontWeight: '700', color: 'var(--accent-color)' }}>coordinating projects</span> in student organizations.
+                        and internal web platforms for AI solutions. <span style={{ fontWeight: '700', color: 'var(--accent-color)' }}>Proficient in Python, Docker, and Exploratory Data Analysis</span>. 
+                        Proactive and driven to turn data into reliable, usable insights, with a record of <span style={{ fontWeight: '700', color: 'var(--accent-color)' }}>leading teams</span> and <span style={{ fontWeight: '700', color: 'var(--accent-color)' }}>coordinating projects</span> in student organizations.
                     </p>
                     <motion.a href="https://drive.google.com/file/d/1bATWsKp1MjRBxA6OhrBTZowWAyz6owhu/view?usp=drive_link" target="_blank" className="cv-button" whileHover={{scale:1.05}} whileTap={{scale:0.95}}>Download CV</motion.a>
                 </div>
